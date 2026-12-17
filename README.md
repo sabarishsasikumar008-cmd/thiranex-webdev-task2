@@ -43,3 +43,18 @@ The contact form is a front-end demonstration. It validates input in the browser
 - Run Lighthouse in Chrome DevTools for Accessibility and SEO.
 - Fix any audit issues and capture screenshots of the final result.
 - Do not claim a Lighthouse score until you have run the audit on the submitted build.
+
+
+## Task 2 — Advanced CSS3 & Responsive Architecture
+
+The portfolio now includes:
+- CSS Grid and Flexbox layouts across the page sections.
+- Responsive breakpoints for tablet and mobile layouts.
+- A shared CSS custom-property theme system.
+- Dark/light theme switching with the selected theme saved in `localStorage`.
+- Accessible theme and mobile-navigation controls.
+- Hover, focus, and transition effects with reduced-motion support.
+- Existing contact form validation retained (the form is a front-end demonstration and does not send messages).
+
+### Run locally
+Open the project folder in Visual Studio Code. Open `index.html` in a browser, or use the VS Code Live Server extension and select **Open with Live Server**. Keep the `css` and `js` folders in the same locations as shown in the project structure.
